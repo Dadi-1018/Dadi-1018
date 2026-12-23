@@ -2,7 +2,7 @@
 
 # Hi there, I'm Dadi 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9E5B&center=true&vCenter=true&width=480&lines=C%2B%2B+%2F+Win32+%2F+GDI%2B+Developer;Building+Dream+Minecraft+Launcher;Reverse+Engineering+Enthusiast;Learning+something+new+every+day)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9E5B&center=true&vCenter=true&width=480&lines=C%2B%2B+%2F+Win32+%2F+GDI%2B+Developer;Reverse+Engineering+Enthusiast;Learning+something+new+every+day)](https://git.io/typing-svg)
 
 [![Profile Views](https://komarev.com/ghpvc/?username=Dadi-1018&label=Profile%20Views&color=2E9E5B&style=flat)](https://github.com/Dadi-1018)
 
@@ -12,7 +12,6 @@
 
 ## 🧑‍💻 About Me
 
-- 🔭 Currently building **[Dream Minecraft Launcher](https://github.com/Dadi-1018/DML-MCLauncher)** — a minimal Minecraft launcher written in pure **C++ / Win32 / GDI+**
 - 🌱 Into **reverse engineering**, Windows desktop development and low-level programming
 - 🎮 Minecraft & games fan, occasionally tinkering with mods and tooling
 - 💬 Ask me about **C++**, **Win32 API**, **Minecraft** or **reverse engineering**
@@ -32,18 +31,6 @@
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
 
 </div>
-
----
-
-## 🚀 Featured Project
-
-**Dream Minecraft Launcher (DML)** — 极简 Minecraft 启动器
-
-- 🎨 纯 C++ / Win32 / GDI+ 手绘界面，无第三方 UI 库、无运行时依赖，编译产物只有一个 exe
-- ⚙️ 自行解析 `version.json`（含 `inheritsFrom` 继承与 `rules` 过滤），拼出完整 `java` 命令行
-- 📥 内置下载页：走 BMCLAPI 镜像，一次拉全版本 JSON、客户端 jar、依赖库与资源对象
-- 🔐 账号支持离线与微软账号（设备码授权），refresh token 经 DPAPI 加密落盘
-- 🧩 支持 Forge / OptiFine 安装包下载
 
 ---
 
