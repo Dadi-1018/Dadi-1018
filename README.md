@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://github.com/Dadi-1018/DML-MCLauncher/raw/main/assets/logo/dml-logo-256.png" alt="DML" width="120" />
-
 # Hi there, I'm Dadi 👋
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9E5B&center=true&vCenter=true&width=480&lines=C%2B%2B+%2F+Win32+%2F+GDI%2B+Developer;Building+Dream+Minecraft+Launcher;Reverse+Engineering+Enthusiast;Learning+something+new+every+day)](https://git.io/typing-svg)
@@ -39,14 +37,6 @@
 
 ## 🚀 Featured Project
 
-<div align="center">
-
-<a href="https://github.com/Dadi-1018/DML-MCLauncher">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Dadi-1018&repo=DML-MCLauncher&theme=vue" alt="DML-MCLauncher" />
-</a>
-
-</div>
-
 **Dream Minecraft Launcher (DML)** — 极简 Minecraft 启动器
 
 - 🎨 纯 C++ / Win32 / GDI+ 手绘界面，无第三方 UI 库、无运行时依赖，编译产物只有一个 exe
@@ -54,11 +44,6 @@
 - 📥 内置下载页：走 BMCLAPI 镜像，一次拉全版本 JSON、客户端 jar、依赖库与资源对象
 - 🔐 账号支持离线与微软账号（设备码授权），refresh token 经 DPAPI 加密落盘
 - 🧩 支持 Forge / OptiFine 安装包下载
-
-<p align="center">
-  <img src="https://github.com/Dadi-1018/DML-MCLauncher/raw/main/docs/preview-idle.png" alt="DML 开始页" width="420" />
-  <img src="https://github.com/Dadi-1018/DML-MCLauncher/raw/main/docs/preview-download.png" alt="DML 下载页" width="420" />
-</p>
 
 ---
 
